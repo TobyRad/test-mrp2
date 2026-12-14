@@ -1,0 +1,25 @@
+{
+    "name": "test mrp2",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "mrp2": "github:tobyrad/mrp#master"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.34",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
